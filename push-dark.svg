@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="git push origin main"><defs>
+<linearGradient id="bg_push" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06121f"/><stop offset="1" stop-color="#0a2540"/></linearGradient>
+<linearGradient id="ac_push" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<pattern id="gr_push" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/></pattern>
+</defs><rect x="1" y="1" width="898" height="88" rx="18" fill="url(#bg_push)" stroke="#164e73" stroke-width="2"/><rect x="1" y="1" width="898" height="88" rx="18" fill="url(#gr_push)"/><text x="40" y="54" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" fill="#22d3ee">$</text><text x="66" y="54" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" fill="#e6f6ff">git push origin main <tspan fill="#38bdf8">--keep-learning</tspan></text></svg>

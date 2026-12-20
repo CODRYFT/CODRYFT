@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="56" viewBox="0 0 200 56" role="img" aria-label="Instagram"><defs>
+<linearGradient id="bg_l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06121f"/><stop offset="1" stop-color="#0a2540"/></linearGradient>
+<linearGradient id="ac_l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<pattern id="gr_l" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/></pattern>
+</defs><rect x="1" y="1" width="198" height="54" rx="28" fill="#0b1f33" stroke="url(#ac_l)" stroke-width="2"/><circle cx="32" cy="28" r="8" fill="url(#ac_l)"/><text x="56" y="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e6f6ff">Instagram</text></svg>
