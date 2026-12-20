@@ -16,13 +16,12 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CODRYFT&show_icons=true&hide_border=true&bg_color=0a2540&title_color=22d3ee&icon_color=38bdf8&text_color=e6f6ff&ring_color=22d3ee">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=CODRYFT&show_icons=true&hide_border=true&bg_color=e0f2fe&title_color=0891b2&icon_color=0284c7&text_color=0c2a3f&ring_color=0891b2">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CODRYFT&show_icons=true&border_color=2b1a33&border_radius=14&bg_color=0f0d17&title_color=ff2d55&icon_color=ff4d9a&text_color=f3eaf7&ring_color=ff2d55">
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=CODRYFT&show_icons=true&border_color=f9c6d4&border_radius=14&bg_color=ffffff&title_color=e11d48&icon_color=db2777&text_color=2a1020&ring_color=e11d48" height="170">
 </picture>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CODRYFT&hide_border=true&background=0a2540&ring=22d3ee&fire=38bdf8&currStreakLabel=22d3ee&sideLabels=7aa7c0&currStreakNum=e6f6ff&sideNums=e6f6ff&dates=7aa7c0">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=CODRYFT&hide_border=true&background=e0f2fe&ring=0891b2&fire=0284c7&currStreakLabel=0891b2&sideLabels=3d6a85&currStreakNum=0c2a3f&sideNums=0c2a3f&dates=3d6a85">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CODRYFT&stroke=2b1a33&border_radius=14&background=0f0d17&ring=ff2d55&fire=ff4d9a&currStreakLabel=ff2d55&sideLabels=9a8aa8&currStreakNum=f3eaf7&sideNums=f3eaf7&dates=9a8aa8">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=CODRYFT&stroke=f9c6d4&border_radius=14&background=ffffff&ring=e11d48&fire=db2777&currStreakLabel=e11d48&sideLabels=7a4a5c&currStreakNum=2a1020&sideNums=2a1020&dates=7a4a5c" height="170">
 </picture>
 
 <picture>
